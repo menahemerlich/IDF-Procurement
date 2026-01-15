@@ -8,7 +8,10 @@ import { DatabaseModule } from 'src/db/databade.module';
   imports: [DatabaseModule],
   controllers: [CollectionController],
   providers: [CollectionService,
-  ...collectionProviders,]
+  ...collectionProviders,],
+  exports: [
+    ...collectionProviders, 
+  ],
 })
 export class CollectionModule {}
 
